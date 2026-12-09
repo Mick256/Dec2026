@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "cc7c2eca-cf03-4334-95f7-7135e19d9b79",
+    "Name": "UsrDummyProcess",
+    "ModifiedOnUtc": "\/Date(1796776373000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Dummy process",
+    "DependsOn": []
+  }
+}
