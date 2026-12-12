@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6b461a28-2e8e-4694-aaf4-f1cf71b00af1",
+    "Name": "UsrYachtStatus",
+    "ModifiedOnUtc": "\/Date(1797020368000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Yacht statuses",
+    "DependsOn": []
+  }
+}

@@ -3,10 +3,29 @@
     "UId": "addad929-3036-4e1e-a355-98e3392063c8",
     "Name": "UsrYacht",
     "Type": 1,
-    "ModifiedOnUtc": "\/Date(1731959136000)\/",
+    "ModifiedOnUtc": "\/Date(1796869987000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/UsrYacht.csproj",
     "Description": "#OriginalMaintainer:Customer",
-    "DependsOn": []
+    "DependsOn": [
+      {
+        "UId": "012e2e14-082b-ac2b-da5a-2fc87bad41d4",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCore",
+        "Type": 1
+      },
+      {
+        "UId": "4d4bb835-5d0f-49a1-84db-924d4eab9f05",
+        "PackageVersion": "0.0.1",
+        "Name": "CrtTemplateDesigner",
+        "Type": 1
+      },
+      {
+        "UId": "c671039b-b185-49e8-aa4b-20d809f8b6f1",
+        "Name": "UsrMain",
+        "Type": 1,
+        "InstallBehavior": 1
+      }
+    ]
   }
 }

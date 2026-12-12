@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "bb0660a6-0055-285b-5381-26be2d36e286",
+    "Name": "UsrTraffLightBlueDelete",
+    "DBEngineType": 0,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1796941970000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "be1878f4-0441-472e-bef6-deb06153a1ee",
+    "Name": "UsrCategoryInYacht",
+    "ModifiedOnUtc": "\/Date(1797045934000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Category in yacht",
+    "DependsOn": []
+  }
+}
